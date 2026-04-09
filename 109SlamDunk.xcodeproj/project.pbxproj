@@ -3,33 +3,79 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 60;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		746A26752F87806A0076A047 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 746A266B2F87806A0076A047 /* Assets.xcassets */; };
+		746A26772F87806A0076A047 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 746A266F2F87806A0076A047 /* LaunchScreen.storyboard */; };
+		746A26782F87806A0076A047 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 746A26712F87806A0076A047 /* Main.storyboard */; };
+		746A26792F87806A0076A047 /* Color+Slam.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A264A2F87806A0076A047 /* Color+Slam.swift */; };
+		746A267A2F87806A0076A047 /* View+SlamStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A264B2F87806A0076A047 /* View+SlamStyle.swift */; };
+		746A267B2F87806A0076A047 /* AppLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A264D2F87806A0076A047 /* AppLinks.swift */; };
+		746A267C2F87806A0076A047 /* DateFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A264E2F87806A0076A047 /* DateFormatting.swift */; };
+		746A267D2F87806A0076A047 /* SlamModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A26512F87806A0076A047 /* SlamModels.swift */; };
+		746A267E2F87806A0076A047 /* SlamDunkViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A26532F87806A0076A047 /* SlamDunkViewModel.swift */; };
+		746A267F2F87806A0076A047 /* ChallengeCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A26552F87806A0076A047 /* ChallengeCard.swift */; };
+		746A26802F87806A0076A047 /* PlayerCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A26562F87806A0076A047 /* PlayerCard.swift */; };
+		746A26812F87806A0076A047 /* SessionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A26572F87806A0076A047 /* SessionCard.swift */; };
+		746A26822F87806A0076A047 /* ShotRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A26582F87806A0076A047 /* ShotRow.swift */; };
+		746A26832F87806A0076A047 /* StatCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A26592F87806A0076A047 /* StatCard.swift */; };
+		746A26842F87806A0076A047 /* ChallengesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A265B2F87806A0076A047 /* ChallengesView.swift */; };
+		746A26852F87806A0076A047 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A265C2F87806A0076A047 /* HomeView.swift */; };
+		746A26862F87806A0076A047 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A265D2F87806A0076A047 /* OnboardingView.swift */; };
+		746A26872F87806A0076A047 /* PlayerDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A265E2F87806A0076A047 /* PlayerDashboardView.swift */; };
+		746A26882F87806A0076A047 /* PlayersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A265F2F87806A0076A047 /* PlayersView.swift */; };
+		746A26892F87806A0076A047 /* SessionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A26602F87806A0076A047 /* SessionsView.swift */; };
+		746A268A2F87806A0076A047 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A26612F87806A0076A047 /* SettingsView.swift */; };
+		746A268B2F87806A0076A047 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A26622F87806A0076A047 /* StatsView.swift */; };
+		746A268C2F87806A0076A047 /* AddChallengeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A26642F87806A0076A047 /* AddChallengeView.swift */; };
+		746A268D2F87806A0076A047 /* AddPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A26652F87806A0076A047 /* AddPlayerView.swift */; };
+		746A268E2F87806A0076A047 /* AddSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A26662F87806A0076A047 /* AddSessionView.swift */; };
+		746A268F2F87806A0076A047 /* AddShotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A26672F87806A0076A047 /* AddShotView.swift */; };
+		746A26902F87806A0076A047 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A266A2F87806A0076A047 /* AppDelegate.swift */; };
+		746A26912F87806A0076A047 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A266C2F87806A0076A047 /* ContentView.swift */; };
+		746A26922F87806A0076A047 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A26722F87806A0076A047 /* SceneDelegate.swift */; };
+		746A26932F87806A0076A047 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A26732F87806A0076A047 /* ViewController.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		18022AA60E9696198E7EC441 /* Pods_109SlamDunk.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_109SlamDunk.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B9FCC2AB61FE053CEFE9B2A /* Pods-109SlamDunk.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-109SlamDunk.debug.xcconfig"; path = "Target Support Files/Pods-109SlamDunk/Pods-109SlamDunk.debug.xcconfig"; sourceTree = "<group>"; };
+		698F523FA114097F70442378 /* Pods-109SlamDunk.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-109SlamDunk.release.xcconfig"; path = "Target Support Files/Pods-109SlamDunk/Pods-109SlamDunk.release.xcconfig"; sourceTree = "<group>"; };
+		746A264A2F87806A0076A047 /* Color+Slam.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Slam.swift"; sourceTree = "<group>"; };
+		746A264B2F87806A0076A047 /* View+SlamStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+SlamStyle.swift"; sourceTree = "<group>"; };
+		746A264D2F87806A0076A047 /* AppLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLinks.swift; sourceTree = "<group>"; };
+		746A264E2F87806A0076A047 /* DateFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateFormatting.swift; sourceTree = "<group>"; };
+		746A26512F87806A0076A047 /* SlamModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlamModels.swift; sourceTree = "<group>"; };
+		746A26532F87806A0076A047 /* SlamDunkViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlamDunkViewModel.swift; sourceTree = "<group>"; };
+		746A26552F87806A0076A047 /* ChallengeCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengeCard.swift; sourceTree = "<group>"; };
+		746A26562F87806A0076A047 /* PlayerCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerCard.swift; sourceTree = "<group>"; };
+		746A26572F87806A0076A047 /* SessionCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionCard.swift; sourceTree = "<group>"; };
+		746A26582F87806A0076A047 /* ShotRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotRow.swift; sourceTree = "<group>"; };
+		746A26592F87806A0076A047 /* StatCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatCard.swift; sourceTree = "<group>"; };
+		746A265B2F87806A0076A047 /* ChallengesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengesView.swift; sourceTree = "<group>"; };
+		746A265C2F87806A0076A047 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		746A265D2F87806A0076A047 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		746A265E2F87806A0076A047 /* PlayerDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerDashboardView.swift; sourceTree = "<group>"; };
+		746A265F2F87806A0076A047 /* PlayersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayersView.swift; sourceTree = "<group>"; };
+		746A26602F87806A0076A047 /* SessionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionsView.swift; sourceTree = "<group>"; };
+		746A26612F87806A0076A047 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		746A26622F87806A0076A047 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		746A26642F87806A0076A047 /* AddChallengeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddChallengeView.swift; sourceTree = "<group>"; };
+		746A26652F87806A0076A047 /* AddPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddPlayerView.swift; sourceTree = "<group>"; };
+		746A26662F87806A0076A047 /* AddSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddSessionView.swift; sourceTree = "<group>"; };
+		746A26672F87806A0076A047 /* AddShotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddShotView.swift; sourceTree = "<group>"; };
+		746A266A2F87806A0076A047 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		746A266B2F87806A0076A047 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		746A266C2F87806A0076A047 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		746A266D2F87806A0076A047 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		746A266E2F87806A0076A047 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		746A26702F87806A0076A047 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		746A26722F87806A0076A047 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		746A26732F87806A0076A047 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		746AD2EE2F7C05AB0076A047 /* 109SlamDunk.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 109SlamDunk.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		746AD3002F7C05AC0076A047 /* Exceptions for "109SlamDunk" folder in "109SlamDunk" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 746AD2ED2F7C05AB0076A047 /* 109SlamDunk */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		746AD2F02F7C05AB0076A047 /* 109SlamDunk */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				746AD3002F7C05AC0076A047 /* Exceptions for "109SlamDunk" folder in "109SlamDunk" target */,
-			);
-			path = 109SlamDunk;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		746AD2EB2F7C05AB0076A047 /* Frameworks */ = {
@@ -42,11 +88,131 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		6CC66CB77125DDF55B444047 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				18022AA60E9696198E7EC441 /* Pods_109SlamDunk.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		746A264C2F87806A0076A047 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				746A264A2F87806A0076A047 /* Color+Slam.swift */,
+				746A264B2F87806A0076A047 /* View+SlamStyle.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		746A264F2F87806A0076A047 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				746A264D2F87806A0076A047 /* AppLinks.swift */,
+				746A264E2F87806A0076A047 /* DateFormatting.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		746A26502F87806A0076A047 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				746A264C2F87806A0076A047 /* Extensions */,
+				746A264F2F87806A0076A047 /* Utils */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		746A26522F87806A0076A047 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				746A26512F87806A0076A047 /* SlamModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		746A26542F87806A0076A047 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				746A26532F87806A0076A047 /* SlamDunkViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		746A265A2F87806A0076A047 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				746A26552F87806A0076A047 /* ChallengeCard.swift */,
+				746A26562F87806A0076A047 /* PlayerCard.swift */,
+				746A26572F87806A0076A047 /* SessionCard.swift */,
+				746A26582F87806A0076A047 /* ShotRow.swift */,
+				746A26592F87806A0076A047 /* StatCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		746A26632F87806A0076A047 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				746A265B2F87806A0076A047 /* ChallengesView.swift */,
+				746A265C2F87806A0076A047 /* HomeView.swift */,
+				746A265D2F87806A0076A047 /* OnboardingView.swift */,
+				746A265E2F87806A0076A047 /* PlayerDashboardView.swift */,
+				746A265F2F87806A0076A047 /* PlayersView.swift */,
+				746A26602F87806A0076A047 /* SessionsView.swift */,
+				746A26612F87806A0076A047 /* SettingsView.swift */,
+				746A26622F87806A0076A047 /* StatsView.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		746A26682F87806A0076A047 /* Sheets */ = {
+			isa = PBXGroup;
+			children = (
+				746A26642F87806A0076A047 /* AddChallengeView.swift */,
+				746A26652F87806A0076A047 /* AddPlayerView.swift */,
+				746A26662F87806A0076A047 /* AddSessionView.swift */,
+				746A26672F87806A0076A047 /* AddShotView.swift */,
+			);
+			path = Sheets;
+			sourceTree = "<group>";
+		};
+		746A26692F87806A0076A047 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				746A265A2F87806A0076A047 /* Components */,
+				746A26632F87806A0076A047 /* Screens */,
+				746A26682F87806A0076A047 /* Sheets */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		746A26742F87806A0076A047 /* 109SlamDunk */ = {
+			isa = PBXGroup;
+			children = (
+				746A26502F87806A0076A047 /* Core */,
+				746A26522F87806A0076A047 /* Models */,
+				746A26542F87806A0076A047 /* ViewModels */,
+				746A26692F87806A0076A047 /* Views */,
+				746A266A2F87806A0076A047 /* AppDelegate.swift */,
+				746A266B2F87806A0076A047 /* Assets.xcassets */,
+				746A266C2F87806A0076A047 /* ContentView.swift */,
+				746A266D2F87806A0076A047 /* Info.plist */,
+				746A266F2F87806A0076A047 /* LaunchScreen.storyboard */,
+				746A26712F87806A0076A047 /* Main.storyboard */,
+				746A26722F87806A0076A047 /* SceneDelegate.swift */,
+				746A26732F87806A0076A047 /* ViewController.swift */,
+			);
+			path = 109SlamDunk;
+			sourceTree = "<group>";
+		};
 		746AD2E52F7C05AB0076A047 = {
 			isa = PBXGroup;
 			children = (
-				746AD2F02F7C05AB0076A047 /* 109SlamDunk */,
+				746A26742F87806A0076A047 /* 109SlamDunk */,
 				746AD2EF2F7C05AB0076A047 /* Products */,
+				7B76F83E7D485B85F2BEA9EE /* Pods */,
+				6CC66CB77125DDF55B444047 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +224,15 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		7B76F83E7D485B85F2BEA9EE /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				3B9FCC2AB61FE053CEFE9B2A /* Pods-109SlamDunk.debug.xcconfig */,
+				698F523FA114097F70442378 /* Pods-109SlamDunk.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,6 +240,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 746AD3012F7C05AC0076A047 /* Build configuration list for PBXNativeTarget "109SlamDunk" */;
 			buildPhases = (
+				88E01C7F1A4069297B57A3F2 /* [CP] Check Pods Manifest.lock */,
 				746AD2EA2F7C05AB0076A047 /* Sources */,
 				746AD2EB2F7C05AB0076A047 /* Frameworks */,
 				746AD2EC2F7C05AB0076A047 /* Resources */,
@@ -73,12 +249,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				746AD2F02F7C05AB0076A047 /* 109SlamDunk */,
-			);
 			name = 109SlamDunk;
-			packageProductDependencies = (
-			);
 			productName = 109SlamDunk;
 			productReference = 746AD2EE2F7C05AB0076A047 /* 109SlamDunk.app */;
 			productType = "com.apple.product-type.application";
@@ -99,6 +270,7 @@
 				};
 			};
 			buildConfigurationList = 746AD2E92F7C05AB0076A047 /* Build configuration list for PBXProject "109SlamDunk" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -106,8 +278,6 @@
 				Base,
 			);
 			mainGroup = 746AD2E52F7C05AB0076A047;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 746AD2EF2F7C05AB0076A047 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -122,24 +292,99 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				746A26752F87806A0076A047 /* Assets.xcassets in Resources */,
+				746A26772F87806A0076A047 /* LaunchScreen.storyboard in Resources */,
+				746A26782F87806A0076A047 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		88E01C7F1A4069297B57A3F2 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-109SlamDunk-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		746AD2EA2F7C05AB0076A047 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				746A26792F87806A0076A047 /* Color+Slam.swift in Sources */,
+				746A267A2F87806A0076A047 /* View+SlamStyle.swift in Sources */,
+				746A267B2F87806A0076A047 /* AppLinks.swift in Sources */,
+				746A267C2F87806A0076A047 /* DateFormatting.swift in Sources */,
+				746A267D2F87806A0076A047 /* SlamModels.swift in Sources */,
+				746A267E2F87806A0076A047 /* SlamDunkViewModel.swift in Sources */,
+				746A267F2F87806A0076A047 /* ChallengeCard.swift in Sources */,
+				746A26802F87806A0076A047 /* PlayerCard.swift in Sources */,
+				746A26812F87806A0076A047 /* SessionCard.swift in Sources */,
+				746A26822F87806A0076A047 /* ShotRow.swift in Sources */,
+				746A26832F87806A0076A047 /* StatCard.swift in Sources */,
+				746A26842F87806A0076A047 /* ChallengesView.swift in Sources */,
+				746A26852F87806A0076A047 /* HomeView.swift in Sources */,
+				746A26862F87806A0076A047 /* OnboardingView.swift in Sources */,
+				746A26872F87806A0076A047 /* PlayerDashboardView.swift in Sources */,
+				746A26882F87806A0076A047 /* PlayersView.swift in Sources */,
+				746A26892F87806A0076A047 /* SessionsView.swift in Sources */,
+				746A268A2F87806A0076A047 /* SettingsView.swift in Sources */,
+				746A268B2F87806A0076A047 /* StatsView.swift in Sources */,
+				746A268C2F87806A0076A047 /* AddChallengeView.swift in Sources */,
+				746A268D2F87806A0076A047 /* AddPlayerView.swift in Sources */,
+				746A268E2F87806A0076A047 /* AddSessionView.swift in Sources */,
+				746A268F2F87806A0076A047 /* AddShotView.swift in Sources */,
+				746A26902F87806A0076A047 /* AppDelegate.swift in Sources */,
+				746A26912F87806A0076A047 /* ContentView.swift in Sources */,
+				746A26922F87806A0076A047 /* SceneDelegate.swift in Sources */,
+				746A26932F87806A0076A047 /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		746A266F2F87806A0076A047 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				746A266E2F87806A0076A047 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		746A26712F87806A0076A047 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				746A26702F87806A0076A047 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		746AD3022F7C05AC0076A047 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3B9FCC2AB61FE053CEFE9B2A /* Pods-109SlamDunk.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -147,30 +392,37 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 109SlamDunk/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "!SlamDunk";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.mycompany.-09SlamDunk";
+				PRODUCT_BUNDLE_IDENTIFIER = com.uza.sl3md9nk;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
 		746AD3032F7C05AC0076A047 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 698F523FA114097F70442378 /* Pods-109SlamDunk.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -178,25 +430,31 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 109SlamDunk/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "!SlamDunk";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.mycompany.-09SlamDunk";
+				PRODUCT_BUNDLE_IDENTIFIER = com.uza.sl3md9nk;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
