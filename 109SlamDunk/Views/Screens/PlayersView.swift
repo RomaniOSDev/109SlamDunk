@@ -5,7 +5,7 @@ struct PlayersView: View {
     @State private var showAddPlayerSheet = false
 
     var body: some View {
-        NavigationView {
+        NavigationStack {
             ZStack {
                 LinearGradient(
                     colors: [Color.slamBackground, Color.slamAccent.opacity(0.08)],
@@ -14,49 +14,73 @@ struct PlayersView: View {
                 )
                 .ignoresSafeArea()
 
-                ScrollView {
-                    LazyVStack(spacing: 12) {
-                        ForEach(viewModel.players) { player in
-                            PlayerCard(player: player)
-                                .onTapGesture {
-                                    viewModel.selectPlayer(player)
+                List {
+                    ForEach(viewModel.players) { player in
+                        PlayerCard(player: player)
+                            .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
+                            .listRowSeparator(.hidden)
+                            .listRowBackground(Color.clear)
+                            .contentShape(Rectangle())
+                            .onTapGesture {
+                                viewModel.selectPlayer(player)
+                            }
+                            .swipeActions {
+                                Button(role: .destructive) {
+                                    viewModel.deletePlayer(player)
+                                } label: {
+                                    Label("Delete", systemImage: "trash")
                                 }
-                                .swipeActions {
-                                    Button(role: .destructive) {
-                                        viewModel.deletePlayer(player)
-                                    } label: {
-                                        Label("Delete", systemImage: "trash")
-                                    }
 
-                                    Button {
-                                        viewModel.toggleFavoritePlayer(player)
-                                    } label: {
-                                        Label("Favorite", systemImage: "star")
-                                    }
-                                    .tint(.slamAccent)
+                                Button {
+                                    viewModel.toggleFavoritePlayer(player)
+                                } label: {
+                                    Label("Favorite", systemImage: "star")
                                 }
-                        }
-
-                        Button("Add Player") {
-                            showAddPlayerSheet = true
-                        }
-                        .frame(maxWidth: .infinity)
-                        .padding()
-                        .background(
-                            LinearGradient(
-                                colors: [Color.slamAccent, Color.slamAccent.opacity(0.85)],
-                                startPoint: .leading,
-                                endPoint: .trailing
-                            )
-                        )
-                        .foregroundColor(.white)
-                        .cornerRadius(12)
-                        .shadow(color: Color.slamAccent.opacity(0.30), radius: 10, x: 0, y: 6)
+                                .tint(.slamAccent)
+                            }
                     }
-                    .padding()
+
+                    Section {
+                        Button {
+                            showAddPlayerSheet = true
+                        } label: {
+                            Text("Add Player")
+                                .font(.headline)
+                                .frame(maxWidth: .infinity)
+                                .padding(.vertical, 14)
+                                .foregroundColor(.white)
+                                .background(
+                                    LinearGradient(
+                                        colors: [Color.slamAccent, Color.slamAccent.opacity(0.85)],
+                                        startPoint: .leading,
+                                        endPoint: .trailing
+                                    )
+                                )
+                                .cornerRadius(12)
+                                .shadow(color: Color.slamAccent.opacity(0.30), radius: 10, x: 0, y: 6)
+                        }
+                        .buttonStyle(.plain)
+                        .listRowInsets(EdgeInsets(top: 12, leading: 16, bottom: 12, trailing: 16))
+                        .listRowSeparator(.hidden)
+                        .listRowBackground(Color.clear)
+                    }
                 }
+                .scrollContentBackground(.hidden)
+                .listStyle(.plain)
             }
             .navigationTitle("Players")
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button {
+                        showAddPlayerSheet = true
+                    } label: {
+                        Image(systemName: "plus.circle.fill")
+                            .font(.title2)
+                            .foregroundStyle(Color.white, Color.slamAccent)
+                    }
+                    .accessibilityLabel("Add Player")
+                }
+            }
             .sheet(isPresented: $showAddPlayerSheet) {
                 AddPlayerView(viewModel: viewModel)
             }

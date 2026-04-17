@@ -4,18 +4,52 @@ struct AddPlayerView: View {
     @Environment(\.dismiss) private var dismiss
     @ObservedObject var viewModel: SlamDunkViewModel
 
+    @FocusState private var focusedField: Field?
+
     @State private var name = ""
     @State private var numberText = ""
     @State private var position = ""
 
+    private enum Field {
+        case name, number, position
+    }
+
+    private var trimmedName: String {
+        name.trimmingCharacters(in: .whitespacesAndNewlines)
+    }
+
+    private var canAddPlayer: Bool {
+        !trimmedName.isEmpty
+    }
+
     var body: some View {
-        NavigationView {
+        NavigationStack {
             Form {
-                Section("Player") {
+                Section {
                     TextField("Name", text: $name)
+                        .focused($focusedField, equals: .name)
                     TextField("Number (optional)", text: $numberText)
                         .keyboardType(.numberPad)
+                        .focused($focusedField, equals: .number)
                     TextField("Position (PG, SG, SF, PF, C)", text: $position)
+                        .focused($focusedField, equals: .position)
+                } header: {
+                    Text("Player")
+                } footer: {
+                    if !canAddPlayer {
+                        Text("Enter a name to add this player.")
+                            .font(.caption)
+                    }
+                }
+
+                Section {
+                    Button("Add Player") {
+                        addPlayerAndDismiss()
+                    }
+                    .disabled(!canAddPlayer)
+                    .frame(maxWidth: .infinity)
+                    .multilineTextAlignment(.center)
+                    .foregroundColor(canAddPlayer ? .slamAccent : .gray)
                 }
             }
             .navigationTitle("New Player")
@@ -26,18 +60,35 @@ struct AddPlayerView: View {
                         .foregroundColor(.slamAccent)
                 }
                 ToolbarItem(placement: .confirmationAction) {
-                    Button("Save") {
-                        let number = Int(numberText)
-                        viewModel.addPlayer(name: name, number: number, position: position.isEmpty ? nil : position)
-                        if let player = viewModel.players.last {
-                            viewModel.selectPlayer(player)
-                        }
-                        dismiss()
+                    Button("Add Player") {
+                        addPlayerAndDismiss()
                     }
-                    .disabled(name.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+                    .disabled(!canAddPlayer)
+                    .foregroundColor(.slamAccent)
+                }
+                ToolbarItemGroup(placement: .keyboard) {
+                    Spacer()
+                    Button("Done") {
+                        focusedField = nil
+                    }
                     .foregroundColor(.slamAccent)
                 }
             }
         }
+    }
+
+    private func addPlayerAndDismiss() {
+        guard canAddPlayer else { return }
+        let number = Int(numberText.trimmingCharacters(in: .whitespacesAndNewlines))
+        let trimmedPosition = position.trimmingCharacters(in: .whitespacesAndNewlines)
+        viewModel.addPlayer(
+            name: trimmedName,
+            number: number,
+            position: trimmedPosition.isEmpty ? nil : trimmedPosition
+        )
+        if let player = viewModel.players.last {
+            viewModel.selectPlayer(player)
+        }
+        dismiss()
     }
 }
