@@ -95,7 +95,7 @@ struct HomeView: View {
 
                 StatCard(
                     title: "Accuracy",
-                    value: String(format: "%.1f%%", selectedPlayer?.fieldGoalPercentage ?? 0),
+                    value: (selectedPlayer?.fieldGoalPercentage ?? 0.0).slamPercentDisplay(fractionDigits: 1),
                     icon: "target",
                     color: .slamAccent
                 )

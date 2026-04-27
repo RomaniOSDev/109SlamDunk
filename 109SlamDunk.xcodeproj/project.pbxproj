@@ -7,6 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		30D282982F9F8D77008D5BDC /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282922F9F8D77008D5BDC /* AppRouter.swift */; };
+		30D282992F9F8D77008D5BDC /* PrivacyWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282942F9F8D77008D5BDC /* PrivacyWebView.swift */; };
+		30D2829A2F9F8D77008D5BDC /* StartMainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282962F9F8D77008D5BDC /* StartMainView.swift */; };
+		30D2829B2F9F8D77008D5BDC /* PersistenceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282932F9F8D77008D5BDC /* PersistenceManager.swift */; };
+		30D2829C2F9F8D77008D5BDC /* SaveService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D282952F9F8D77008D5BDC /* SaveService.swift */; };
 		746A26752F87806A0076A047 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 746A266B2F87806A0076A047 /* Assets.xcassets */; };
 		746A26772F87806A0076A047 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 746A266F2F87806A0076A047 /* LaunchScreen.storyboard */; };
 		746A26782F87806A0076A047 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 746A26712F87806A0076A047 /* Main.storyboard */; };
@@ -37,10 +42,16 @@
 		746A26912F87806A0076A047 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A266C2F87806A0076A047 /* ContentView.swift */; };
 		746A26922F87806A0076A047 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A26722F87806A0076A047 /* SceneDelegate.swift */; };
 		746A26932F87806A0076A047 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746A26732F87806A0076A047 /* ViewController.swift */; };
+		746A26942F87806A0076A047 /* Double+Slam.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B26742F87806A0076A047 /* Double+Slam.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		18022AA60E9696198E7EC441 /* Pods_109SlamDunk.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_109SlamDunk.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		30D282922F9F8D77008D5BDC /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		30D282932F9F8D77008D5BDC /* PersistenceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceManager.swift; sourceTree = "<group>"; };
+		30D282942F9F8D77008D5BDC /* PrivacyWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyWebView.swift; sourceTree = "<group>"; };
+		30D282952F9F8D77008D5BDC /* SaveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveService.swift; sourceTree = "<group>"; };
+		30D282962F9F8D77008D5BDC /* StartMainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartMainView.swift; sourceTree = "<group>"; };
 		3B9FCC2AB61FE053CEFE9B2A /* Pods-109SlamDunk.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-109SlamDunk.debug.xcconfig"; path = "Target Support Files/Pods-109SlamDunk/Pods-109SlamDunk.debug.xcconfig"; sourceTree = "<group>"; };
 		698F523FA114097F70442378 /* Pods-109SlamDunk.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-109SlamDunk.release.xcconfig"; path = "Target Support Files/Pods-109SlamDunk/Pods-109SlamDunk.release.xcconfig"; sourceTree = "<group>"; };
 		746A264A2F87806A0076A047 /* Color+Slam.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Slam.swift"; sourceTree = "<group>"; };
@@ -75,6 +86,7 @@
 		746A26722F87806A0076A047 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		746A26732F87806A0076A047 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		746AD2EE2F7C05AB0076A047 /* 109SlamDunk.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 109SlamDunk.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		746B26742F87806A0076A047 /* Double+Slam.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Double+Slam.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -88,6 +100,18 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		30D282972F9F8D77008D5BDC /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				30D282922F9F8D77008D5BDC /* AppRouter.swift */,
+				30D282932F9F8D77008D5BDC /* PersistenceManager.swift */,
+				30D282942F9F8D77008D5BDC /* PrivacyWebView.swift */,
+				30D282952F9F8D77008D5BDC /* SaveService.swift */,
+				30D282962F9F8D77008D5BDC /* StartMainView.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
 		6CC66CB77125DDF55B444047 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
@@ -101,6 +125,7 @@
 			children = (
 				746A264A2F87806A0076A047 /* Color+Slam.swift */,
 				746A264B2F87806A0076A047 /* View+SlamStyle.swift */,
+				746B26742F87806A0076A047 /* Double+Slam.swift */,
 			);
 			path = Extensions;
 			sourceTree = "<group>";
@@ -202,6 +227,7 @@
 				746A26712F87806A0076A047 /* Main.storyboard */,
 				746A26722F87806A0076A047 /* SceneDelegate.swift */,
 				746A26732F87806A0076A047 /* ViewController.swift */,
+				30D282972F9F8D77008D5BDC /* Router */,
 			);
 			path = 109SlamDunk;
 			sourceTree = "<group>";
@@ -331,6 +357,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				746A26792F87806A0076A047 /* Color+Slam.swift in Sources */,
+				746A26942F87806A0076A047 /* Double+Slam.swift in Sources */,
 				746A267A2F87806A0076A047 /* View+SlamStyle.swift in Sources */,
 				746A267B2F87806A0076A047 /* AppLinks.swift in Sources */,
 				746A267C2F87806A0076A047 /* DateFormatting.swift in Sources */,
@@ -343,6 +370,11 @@
 				746A26832F87806A0076A047 /* StatCard.swift in Sources */,
 				746A26842F87806A0076A047 /* ChallengesView.swift in Sources */,
 				746A26852F87806A0076A047 /* HomeView.swift in Sources */,
+				30D282982F9F8D77008D5BDC /* AppRouter.swift in Sources */,
+				30D282992F9F8D77008D5BDC /* PrivacyWebView.swift in Sources */,
+				30D2829A2F9F8D77008D5BDC /* StartMainView.swift in Sources */,
+				30D2829B2F9F8D77008D5BDC /* PersistenceManager.swift in Sources */,
+				30D2829C2F9F8D77008D5BDC /* SaveService.swift in Sources */,
 				746A26862F87806A0076A047 /* OnboardingView.swift in Sources */,
 				746A26872F87806A0076A047 /* PlayerDashboardView.swift in Sources */,
 				746A26882F87806A0076A047 /* PlayersView.swift in Sources */,
@@ -389,7 +421,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 109SlamDunk/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "!SlamDunk";
@@ -403,7 +435,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.uza.sl3md9nk;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -427,7 +459,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 109SlamDunk/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "!SlamDunk";
@@ -441,7 +473,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.uza.sl3md9nk;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;

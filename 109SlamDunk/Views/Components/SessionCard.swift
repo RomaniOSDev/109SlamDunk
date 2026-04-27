@@ -32,7 +32,7 @@ struct SessionCard: View {
             ProgressView(value: session.percentage / 100)
                 .tint(.slamAccent)
 
-            Text(String(format: "Accuracy: %.1f%%", session.percentage))
+            Text("Accuracy: \(session.percentage.slamPercentDisplay(fractionDigits: 1))")
                 .font(.caption)
                 .foregroundColor(.slamAccent)
 

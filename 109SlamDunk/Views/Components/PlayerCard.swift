@@ -45,7 +45,7 @@ struct PlayerCard: View {
             Spacer()
 
             VStack(alignment: .trailing) {
-                Text(String(format: "%.1f%%", player.fieldGoalPercentage))
+                Text(player.fieldGoalPercentage.slamPercentDisplay(fractionDigits: 1))
                     .foregroundColor(.slamAccent)
                     .font(.title3)
                     .bold()

@@ -101,7 +101,7 @@ struct PlayerDashboardView: View {
 
                 StatCard(
                     title: "Accuracy",
-                    value: String(format: "%.1f%%", viewModel.selectedPlayer?.fieldGoalPercentage ?? 0),
+                    value: (viewModel.selectedPlayer?.fieldGoalPercentage ?? 0.0).slamPercentDisplay(fractionDigits: 1),
                     icon: "target",
                     color: .slamAccent
                 )
@@ -136,7 +136,7 @@ struct PlayerDashboardView: View {
                             .font(.caption)
                             .foregroundColor(.black)
 
-                        Text(String(format: "%.0f%%", stats.percentage))
+                        Text(stats.percentage.slamPercentDisplay(fractionDigits: 0))
                             .font(.caption2)
                             .foregroundColor(.slamAccent)
                             .bold()

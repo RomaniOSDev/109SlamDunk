@@ -28,7 +28,7 @@ struct StatsView: View {
 
                             StatCard(
                                 title: "Overall Accuracy",
-                                value: String(format: "%.1f%%", viewModel.overallPercentage),
+                                value: viewModel.overallPercentage.slamPercentDisplay(fractionDigits: 1),
                                 icon: "target",
                                 color: .slamAccent
                             )
@@ -93,7 +93,7 @@ struct StatsView: View {
 
                                         Spacer()
 
-                                        Text(String(format: "%.1f%%", player.percentage))
+                                        Text(player.percentage.slamPercentDisplay(fractionDigits: 1))
                                             .foregroundColor(.slamAccent)
                                             .bold()
 
